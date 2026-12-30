@@ -1,0 +1,18 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091", "android": "2.2091" },
+  "version": "v1.0.0",
+  "id": "layxd.layoutgen",
+  "name": "Lay xd Generator",
+  "developer": "Lay xd",
+  "description": "Generates level layouts from your settings",
+  "resources": { "files": ["resources/lay_btn.png"] },
+  "dependencies": { "geode.node-ids": ">=v1.23.0" },
+  "settings": {
+    "block-id": {
+      "type": "int", "name": "Outline block ID",
+      "description": "Object ID used to build the layout outline",
+      "default": 467, "min": 1, "max": 3000
+    }
+  }
+}
